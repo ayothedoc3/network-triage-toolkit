@@ -1,0 +1,16 @@
+# Example target list for `nettriage run examples/targets.toml`.
+# Only `host` or `url` is required. A url implies the port and TLS for https.
+
+[[target]]
+name = "Company website"
+url = "https://example.com/"
+
+[[target]]
+name = "Internal mail relay"
+host = "smtp.example.com"
+port = 587
+
+[[target]]
+name = "Public DNS resolver"
+host = "1.1.1.1"
+port = 53
